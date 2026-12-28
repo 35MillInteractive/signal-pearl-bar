@@ -5,8 +5,8 @@ One bar to command your squad in XI: Forever Offline. Controller, mouse or keybo
 ![The bar](images/bar.png)
 
 ## You need
-- XI: Forever Offline **v0.5.7**
-- **Kingdom of Altonis 6.4.2 or newer**, installed and turned on first. The bar works with the Altonis squad and will not install without it.
+- XI: Forever Offline **v0.5.7** or **v0.5.9**
+- **Kingdom of Altonis 6.4.2 or newer**, the version made for your Forever, installed and turned on first. The bar works with the Altonis squad and will not install without it.
 
 Not needed, but they get along: Mog Tent. When the squad sits down at the tent, Rally makes way for it.
 
@@ -27,6 +27,8 @@ A mode stays on until you pick another, also when you change areas or log out.
 ![The Brigade Ledger](images/ledger.png)
 
 ![Direct Command](images/commands.png)
+
+It also knows the Gambit rules that are new in Forever v0.5.9. A member on Sleep Control leaves Dia, Bio and Poison off an extra monster, so it stays asleep, and in Rally nobody runs out to weaken an enemy.
 
 ## Buttons
 - **LB + RB** opens and closes the bar. D-pad and A choose, B goes back.
